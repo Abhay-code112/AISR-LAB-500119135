@@ -2,8 +2,8 @@
 
 - Name: Abhay Kumar Kashyap
 - SAP ID: 500119135
-- Roll No.: R2142230730G
-- Batch: __________
+- Roll No.: R2142230730
+- Batch: B4
 - Partner: None
 
 | Folder | Experiment | Status |
