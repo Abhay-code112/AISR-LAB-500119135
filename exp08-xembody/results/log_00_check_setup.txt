@@ -1,0 +1,15 @@
+pybullet build time: Nov 21 2026 21:40:03
+Python      3.11.18 on Windows AMD64
+PyBullet    API 202010061   data: D:\Robotics_Lab\_external\xembody-env\Lib\site-packages\pybullet_data
+NumPy       2.4.6
+scikit-learn 1.9.1
+
+Robots loaded:
+  kuka_iiwa     7 arm joints, end-effector link 'lbr_iiwa_link_7'
+  franka_panda  7 arm joints, end-effector link 'panda_grasptarget'
+  xarm6         6 arm joints, end-effector link 'link6'
+  kuka_mini     7 arm joints, end-effector link 'lbr_iiwa_link_7'
+
+Snapshot saved to D:\Robotics_Lab\_external\exp8\AISR-Cross-Embodiment-PyBullet-main\results\00_setup_snapshot.png
+
+SETUP OK

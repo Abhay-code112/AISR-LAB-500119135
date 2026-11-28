@@ -1,0 +1,40 @@
+pybullet build time: Nov 21 2026 21:40:03
+E5: kuka_mini base moved along x (Part 3 expert, 20 layouts)
+  base x = 0.00 m | coverage 48% | success 30% | median error 1.54 cm
+  base x = 0.05 m | coverage 67% | success 75% | median error 0.30 cm
+  base x = 0.10 m | coverage 86% | success 100% | median error 0.19 cm
+  base x = 0.15 m | coverage 90% | success 100% | median error 0.19 cm
+E2: number of KUKA demonstrations (20 test layouts per robot)
+  demos 10 | agnostic | kuka_iiwa     success 90%
+  demos 10 | agnostic | franka_panda  success 50%
+  demos 10 | agnostic | xarm6         success 90%
+  demos 10 | agnostic | kuka_mini     success 45%
+  demos 10 | proprio  | kuka_iiwa     success 95%
+  demos 10 | proprio  | franka_panda  success 0%
+  demos 10 | proprio  | xarm6         success 0%
+  demos 10 | proprio  | kuka_mini     success 0%
+  demos 20 | agnostic | kuka_iiwa     success 90%
+  demos 20 | agnostic | franka_panda  success 70%
+  demos 20 | agnostic | xarm6         success 90%
+  demos 20 | agnostic | kuka_mini     success 45%
+  demos 20 | proprio  | kuka_iiwa     success 90%
+  demos 20 | proprio  | franka_panda  success 0%
+  demos 20 | proprio  | xarm6         success 0%
+  demos 20 | proprio  | kuka_mini     success 0%
+  demos 40 | agnostic | kuka_iiwa     success 100%
+  demos 40 | agnostic | franka_panda  success 100%
+  demos 40 | agnostic | xarm6         success 100%
+  demos 40 | agnostic | kuka_mini     success 55%
+  demos 40 | proprio  | kuka_iiwa     success 100%
+  demos 40 | proprio  | franka_panda  success 0%
+  demos 40 | proprio  | xarm6         success 0%
+  demos 40 | proprio  | kuka_mini     success 0%
+  demos 60 | agnostic | kuka_iiwa     success 100%
+  demos 60 | agnostic | franka_panda  success 100%
+  demos 60 | agnostic | xarm6         success 100%
+  demos 60 | agnostic | kuka_mini     success 55%
+  demos 60 | proprio  | kuka_iiwa     success 100%
+  demos 60 | proprio  | franka_panda  success 10%
+  demos 60 | proprio  | xarm6         success 0%
+  demos 60 | proprio  | kuka_mini     success 0%
+saved exercises/exercises.png and CSV files

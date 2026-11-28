@@ -1,0 +1,13 @@
+held_out,training,trained_on,obs,success_rate,median_error_cm,n,mean_steps
+kuka_iiwa,single,franka_panda,agnostic,1.0,0.1587579941857238,20,50.9
+kuka_iiwa,single,franka_panda,proprio,0.0,32.39669991470225,20,nan
+kuka_iiwa,multi,franka_panda+xarm6,agnostic,1.0,0.7482918618046384,20,51.0
+kuka_iiwa,multi,franka_panda+xarm6,proprio,0.0,32.39669991470225,20,nan
+franka_panda,single,kuka_iiwa,agnostic,1.0,0.7782049406720796,20,50.8
+franka_panda,single,kuka_iiwa,proprio,0.0,30.084788767527026,20,nan
+franka_panda,multi,kuka_iiwa+xarm6,agnostic,1.0,0.31647094663406694,20,49.6
+franka_panda,multi,kuka_iiwa+xarm6,proprio,0.05,28.31146306751624,20,278.0
+xarm6,single,kuka_iiwa,agnostic,1.0,0.6006887222321659,20,52.2
+xarm6,single,kuka_iiwa,proprio,0.0,32.39669991470225,20,nan
+xarm6,multi,kuka_iiwa+franka_panda,agnostic,1.0,0.33464597258009926,20,47.65
+xarm6,multi,kuka_iiwa+franka_panda,proprio,0.0,32.39669991470225,20,nan

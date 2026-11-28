@@ -1,0 +1,11 @@
+pybullet build time: Nov 21 2026 21:40:03
+
+JOINT-SPACE replay of kuka_iiwa trajectories (10 episodes)
+robot         success_rate  path_dev_mean_cm  path_dev_max_cm  cube_goal_err_cm
+------------  ------------  ----------------  ---------------  ----------------
+kuka_iiwa     1.000         1.422             2.063            0.046           
+franka_panda  0.000         16.7              25.4             29.2            
+xarm6         0.000         27.2              42.3             34.3            
+kuka_mini     0.000         17.6              21.4             34.3            
+
+Saved results/02_joint_space_transfer.csv and results/02_joint_space_paths.png

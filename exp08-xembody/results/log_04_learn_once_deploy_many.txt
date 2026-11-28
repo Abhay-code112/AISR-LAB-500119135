@@ -1,0 +1,36 @@
+pybullet build time: Nov 21 2026 21:40:03
+Collecting 60 noisy-expert demonstrations on kuka_iiwa ...
+  demos on kuka_iiwa    : 60 episodes, expert success 59/60
+  3893 (observation, action) pairs in 12 s
+  trained BC-agnostic on 14 features in 20 s
+  trained BC-proprio  on 21 features in 22 s
+  kuka_iiwa     expert       success 1.00
+  kuka_iiwa     BC-agnostic  success 1.00
+  kuka_iiwa     BC-proprio   success 1.00
+  franka_panda  expert       success 1.00
+  franka_panda  BC-agnostic  success 1.00
+  franka_panda  BC-proprio   success 0.10
+  xarm6         expert       success 1.00
+  xarm6         BC-agnostic  success 1.00
+  xarm6         BC-proprio   success 0.00
+  kuka_mini     expert       success 0.50
+  kuka_mini     BC-agnostic  success 0.55
+  kuka_mini     BC-proprio   success 0.00
+
+Learn on kuka_iiwa, deploy everywhere (20 episodes each)
+robot         policy       success_rate  mean_steps  median_error_cm
+------------  -----------  ------------  ----------  ---------------
+kuka_iiwa     expert       1.000         50.5        0.160          
+kuka_iiwa     BC-agnostic  1.000         51.2        0.163          
+kuka_iiwa     BC-proprio   1.000         51.3        0.191          
+franka_panda  expert       1.000         46.7        0.123          
+franka_panda  BC-agnostic  1.000         50.1        0.854          
+franka_panda  BC-proprio   0.100         163.5       31.7           
+xarm6         expert       1.000         44.0        0.290          
+xarm6         BC-agnostic  1.000         50.5        0.573          
+xarm6         BC-proprio   0.000         nan         32.3           
+kuka_mini     expert       0.500         44.5        1.451          
+kuka_mini     BC-agnostic  0.550         50.8        1.745          
+kuka_mini     BC-proprio   0.000         nan         32.3           
+
+Saved results/04_learn_once_deploy_many_kuka_iiwa.csv/.png and results/models/

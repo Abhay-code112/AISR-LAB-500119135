@@ -1,0 +1,11 @@
+pybullet build time: Nov 21 2026 21:40:03
+
+TASK-SPACE transfer of the same expert (20 episodes per robot)
+robot         success_rate  mean_steps  median_error_cm
+------------  ------------  ----------  ---------------
+kuka_iiwa     1.000         50.5        0.150          
+franka_panda  1.000         46.6        0.132          
+xarm6         1.000         44.9        0.265          
+kuka_mini     0.300         43.8        1.539          
+
+Saved results/03_task_space_transfer.csv and results/03_task_space_paths.png

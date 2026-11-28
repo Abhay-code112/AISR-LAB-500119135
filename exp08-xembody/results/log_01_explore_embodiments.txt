@@ -1,0 +1,11 @@
+pybullet build time: Nov 21 2026 21:40:03
+
+Embodiment summary (task_coverage = share of task points reachable, gripper down)
+robot         dof  joint_range_deg  max_reach_m  task_coverage
+------------  ---  ---------------  -----------  -------------
+kuka_iiwa     7    298.6            0.945        1.000        
+franka_panda  7    282.0            0.944        1.000        
+xarm6         6    485.2            0.759        1.000        
+kuka_mini     7    298.6            0.662        0.478        
+
+Saved results/01_embodiments.csv, results/01_workspace.png, results/01_robots.png

@@ -1,0 +1,31 @@
+pybullet build time: Nov 21 2026 21:40:03
+  test kuka_iiwa     | single (franka_panda)                    | agnostic success 1.00
+  test kuka_iiwa     | single (franka_panda)                    | proprio  success 0.00
+  test kuka_iiwa     | multi (franka_panda + xarm6)             | agnostic success 1.00
+  test kuka_iiwa     | multi (franka_panda + xarm6)             | proprio  success 0.00
+  test franka_panda  | single (kuka_iiwa)                       | agnostic success 1.00
+  test franka_panda  | single (kuka_iiwa)                       | proprio  success 0.00
+  test franka_panda  | multi (kuka_iiwa + xarm6)                | agnostic success 1.00
+  test franka_panda  | multi (kuka_iiwa + xarm6)                | proprio  success 0.05
+  test xarm6         | single (kuka_iiwa)                       | agnostic success 1.00
+  test xarm6         | single (kuka_iiwa)                       | proprio  success 0.00
+  test xarm6         | multi (kuka_iiwa + franka_panda)         | agnostic success 1.00
+  test xarm6         | multi (kuka_iiwa + franka_panda)         | proprio  success 0.00
+
+Leave-one-embodiment-out
+held_out      training  trained_on              obs       success_rate  median_error_cm
+------------  --------  ----------------------  --------  ------------  ---------------
+kuka_iiwa     single    franka_panda            agnostic  1.000         0.159          
+kuka_iiwa     single    franka_panda            proprio   0.000         32.4           
+kuka_iiwa     multi     franka_panda+xarm6      agnostic  1.000         0.748          
+kuka_iiwa     multi     franka_panda+xarm6      proprio   0.000         32.4           
+franka_panda  single    kuka_iiwa               agnostic  1.000         0.778          
+franka_panda  single    kuka_iiwa               proprio   0.000         30.1           
+franka_panda  multi     kuka_iiwa+xarm6         agnostic  1.000         0.316          
+franka_panda  multi     kuka_iiwa+xarm6         proprio   0.050         28.3           
+xarm6         single    kuka_iiwa               agnostic  1.000         0.601          
+xarm6         single    kuka_iiwa               proprio   0.000         32.4           
+xarm6         multi     kuka_iiwa+franka_panda  agnostic  1.000         0.335          
+xarm6         multi     kuka_iiwa+franka_panda  proprio   0.000         32.4           
+
+Saved results/05_multi_embodiment.csv and results/05_multi_embodiment.png
