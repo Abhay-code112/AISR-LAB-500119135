@@ -26,8 +26,3 @@ Python 3.12, `pip install numpy scipy matplotlib jupyterlab`. Open each notebook
 - AISR-Cross-Embodiment-PyBullet course project (Experiment 8 code and manual)
 - Russell and Norvig, AI: A Modern Approach; Sutton and Barto, Reinforcement Learning (further references are listed in the report)
 
-## AI tools
-Claude (Anthropic), used through Claude Code. It changed parameters and plots in the Experiment 1 and 3-6 notebooks,
-wrote the Experiment 2 notebook, added extra checks, installed Webots and the PyBullet environment, wrote the Experiment 7 batch-run, plotting and Experiment 8 exercise
-scripts, fixed a Windows path bug in the course run script, ran the notebooks and simulations on this laptop,
-and drafted the report text and question answers.
